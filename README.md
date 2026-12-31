@@ -7,6 +7,9 @@ MLP classifier that predicts whether an animal's condition is dangerous, based o
 ## Dataset
 [Animal Condition Classification Dataset](https://www.kaggle.com/datasets/gracehephzibahm/animal-disease) (Kaggle)
 
+## Code
+[Animal Condition Classification Dataset](https://www.kaggle.com/code/mostafaelsayed7/animal-condition-classification) (Kaggle)
+
 - 871 raw records, 839 after removing missing values and duplicates
 - Highly imbalanced: 819 dangerous, 20 non-dangerous
 - The 20 non-dangerous rows contain only 10 unique symptom sets, repeated under different animals
